@@ -1,19 +1,6 @@
-# OS Junk
-.DS_Store
-Thumbs.db
-
-# Node (if I add it later)
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
 
 # Python (for when I add the chess engine)
 __pycache__/
 *.pyc
 .venv/
 .env
-
-# Editor junk
-.vscode/
-.idea/

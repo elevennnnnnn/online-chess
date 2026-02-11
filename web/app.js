@@ -8,7 +8,8 @@ function draw() {
     // 512/8=64
     // fillRect() draws a rectangle starting from (x, y) as the TOP LEFT corner of the rectangle.
     // Therefor, if each square is 64 pixels wide, x and y need to be 64 apart from each iteration.
-
+    // let it be known that this code took an hour to figure out. im very smart
+    
     for (let x=0; x<8; x++) {
         for (let y=0; y<8; y++) {
             if (y % 2 == x % 2) {
